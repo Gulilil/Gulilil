@@ -45,7 +45,7 @@
 
 <img src="metrics/isocalendar.svg" alt="Isometric commit calendar" width="900" />
 
-<sub><i>every tower is a day of work, the taller the tower, the more I shipped</i></sub>
+<sub><i>every tower is a day of pain, the taller the tower, the more stress I possess</i></sub>
 
 </div>
 
